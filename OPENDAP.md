@@ -1,8 +1,8 @@
-``Example query to retrieve all dissolved oxygen and chlorophyll results for buoy BGSUSD2:
+This is an example query to retrieve all dissolved oxygen and chlorophyll results for buoy BGSUSD2:
 
-[http://tds.glos.us/thredds/dodsC/buoy_agg/bgsusd2/bgsusd2.ncml.ascii?time,YCHLOR](http://tds.glos.us/thredds/dodsC/buoy_agg/bgsusd2/bgsusd2.ncml.ascii?time,YCHLOR)
+http://tds.glos.us/thredds/dodsC/buoy_agg/bgsusd2/bgsusd2.ncml.ascii?time,YCHLOR
 
-This is an [OPENDAP](https://www.opendap.org/) request that returns an ASCII result along the lines of 
+The URL is an [OPENDAP](https://www.opendap.org/) request that returns an ASCII result along the lines of 
 
     Dataset {
         Float64 time[time = 5155];
@@ -23,10 +23,14 @@ This is an [OPENDAP](https://www.opendap.org/) request that returns an ASCII res
       .
     2.0, 2.0, 2.0, 2.2
 
+# Manual Generation of Query URL
 
-http://tds.glos.us/thredds/catalog/buoy_agg/bgsusd2/catalog.html
+The URL shown above was created through the following steps:
 
-- Click on bgsusd2.ncml
+1. Go to http://tds/glos.us, then click on `GLOS_Buoys`.
+2. At http://tds.glos.us/thredds/buoys/glos_buoys.html, click on `Buoy_Aggregations`. The underlying data are stored in daily chunks which are aggregated into complete periods of record.
+3. At http://tds.glos.us/thredds/catalog/buoy_agg/catalog.html, find and click on `bgsusd2`.
+4. At http://tds.glos.us/thredds/catalog/buoy_agg/bgsusd2/catalog.html, click on `bgsusd2.ncml`
 
 http://tds.glos.us/thredds/catalog/buoy_agg/bgsusd2/catalog.html?dataset=buoy_agg/bgsusd2/bgsusd2.ncml
 
