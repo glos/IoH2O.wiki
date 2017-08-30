@@ -77,6 +77,10 @@ o Retrieving the most recent time and observation may require two steps (manual 
 
 o Parameter attributes, including units and standard names, are available on the OPENDAP Data Access Form:
 
+---
+
+![OPENDAP Data Access Form](https://github.com/glos/IoH2O/blob/master/OPENDAP_daf.png)
+
 
 
 
