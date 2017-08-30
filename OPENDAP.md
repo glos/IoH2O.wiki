@@ -23,7 +23,7 @@ The URL is an [OPENDAP](https://www.opendap.org/) request that returns an ASCII 
       .
     2.0, 2.0, 2.0, 2.2
 
-# Manual Generation of Query URL
+## Manual Generation of Query URL
 
 The URL shown above was created through the following steps:
 
@@ -44,7 +44,36 @@ The URL shown above was created through the following steps:
     - Click on "Get ASCII button" at top
     - New page opens with query URL and query results
 
+## Notes
+o The URL produced manually is actually http://tds.glos.us/thredds/dodsC/buoy_agg/bgsusd2/bgsusd2.ncml.ascii?time[0:1:5154],YCHLOR[0:1:5154]. The subscript[0:1:5154] loops the retrieval index from 0 to 5154 with an increment of 1. Removing the subscript retrieves all values.
 
+o Retrieving the most recent time and observation may require two steps (manual or programmatic):
+
+  - Inspection of the data description section (DDS) section at the bottom of the OPENDAP page to determine the number of times and observations:
+
+      DDS:
+
+      Dataset {
+          String station_name;
+          Float64 lat;
+          Float64 lon;
+          Float64 depth;
+          Float64 time[time = 5157];
+          Float64 DISOXY[time = 5157];
+          Float64 YCHLOR[time = 5157];
+          Float64 WDIR[time = 5157];
+          Float64 ATMP[time = 5157];
+          Float64 WTMP[time = 5157];
+          Float64 SPCOND[time = 5157];
+          Float64 WSPD[time = 5157];
+          Float64 YBGALG[time = 5157];
+          Float64 PH[time = 5157];
+          Float64 YTURBI[time = 5157];
+          Float64 DIOSAT[time = 5157];
+          Float64 PRES[time = 5157];
+      } buoy_agg/bgsusd2/bgsusd2.ncml;
+
+ 
 
 Click 
 
