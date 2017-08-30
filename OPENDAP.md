@@ -38,7 +38,7 @@ The URL shown above was created through the following steps:
 5. At http://tds.glos.us/thredds/catalog/buoy_agg/bgsusd2/catalog.html?dataset=buoy_agg/bgsusd2/bgsusd
 2.ncml, click on the OPENDAP link.
 
-6. At http://tds.glos.us/thredds/dodsC/buoy_agg/bgsusd2/bgsusd2.ncml.html, 
+6. At http://tds.glos.us/thredds/dodsC/buoy_agg/bgsusd2/bgsusd2.ncml.html (the OPENDAP Data Access Form), 
 
     - Check "time" and "YCHLOR" checkboxes
     - Click on "Get ASCII button" at top
@@ -49,33 +49,34 @@ o The URL produced manually is actually http://tds.glos.us/thredds/dodsC/buoy_ag
 
 o Retrieving the most recent time and observation may require two steps (manual or programmatic):
 
-  - Inspection of the data description section (DDS) section at the bottom of the OPENDAP page to determine the number of times and observations:
+  - Inspection of the data description section (DDS) section at the bottom of the OPENDAP Data Access Form to determine the number of times and observations:
 
-      DDS:
+        DDS: 
+        
+        Dataset {
+            String station_name;
+            Float64 lat;
+            Float64 lon;
+            Float64 depth;
+            Float64 time[time = 5155];
+            Float64 DISOXY[time = 5155];
+            Float64 YCHLOR[time = 5155];
+            Float64 WDIR[time = 5155];
+            Float64 ATMP[time = 5155];
+            Float64 WTMP[time = 5155];
+            Float64 SPCOND[time = 5155];
+            Float64 WSPD[time = 5155];
+            Float64 YBGALG[time = 5155];
+            Float64 PH[time = 5155];
+            Float64 YTURBI[time = 5155];
+            Float64 DIOSAT[time = 5155];
+            Float64 PRES[time = 5155];
+          } buoy_agg/bgsusd2/bgsusd2.ncml;
 
-      Dataset {
-          String station_name;
-          Float64 lat;
-          Float64 lon;
-          Float64 depth;
-          Float64 time[time = 5157];
-          Float64 DISOXY[time = 5157];
-          Float64 YCHLOR[time = 5157];
-          Float64 WDIR[time = 5157];
-          Float64 ATMP[time = 5157];
-          Float64 WTMP[time = 5157];
-          Float64 SPCOND[time = 5157];
-          Float64 WSPD[time = 5157];
-          Float64 YBGALG[time = 5157];
-          Float64 PH[time = 5157];
-          Float64 YTURBI[time = 5157];
-          Float64 DIOSAT[time = 5157];
-          Float64 PRES[time = 5157];
-      } buoy_agg/bgsusd2/bgsusd2.ncml;
+  - Updating/adding the subscript [5154:1:5154] to retrieve the last value (5154 = 5155 - 1 because indexing is zero-based) to provide the URL http://tds.glos.us/thredds/dodsC/buoy_agg/bgsusd2/bgsusd2.ncml.ascii?time[5154:1:5154],YCHLOR[5154:1:5154].
 
- 
+o Parameter attributes, including units and standard names, are available on the OPENDAP Data Access Form:
 
-Click 
 
 
 
