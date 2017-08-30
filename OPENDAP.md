@@ -30,17 +30,13 @@ The URL shown above was created through the following steps:
 1. Go to http://tds/glos.us, then click on `GLOS_Buoys`.
 2. At http://tds.glos.us/thredds/buoys/glos_buoys.html, click on `Buoy_Aggregations`. The underlying data are stored in daily chunks which are aggregated into complete periods of record.
 3. At http://tds.glos.us/thredds/catalog/buoy_agg/catalog.html, find and click on `bgsusd2`.
-4. At http://tds.glos.us/thredds/catalog/buoy_agg/bgsusd2/catalog.html, click on `bgsusd2.ncml`
+4. At http://tds.glos.us/thredds/catalog/buoy_agg/bgsusd2/catalog.html, click on `bgsusd2.ncml`.
+5. At http://tds.glos.us/thredds/catalog/buoy_agg/bgsusd2/catalog.html?dataset=buoy_agg/bgsusd2/bgsusd2.ncml, click on the OPENDAP link.
+6. At http://tds.glos.us/thredds/dodsC/buoy_agg/bgsusd2/bgsusd2.ncml.html, 
 
-http://tds.glos.us/thredds/catalog/buoy_agg/bgsusd2/catalog.html?dataset=buoy_agg/bgsusd2/bgsusd2.ncml
-
-- Click on OPENDAP 
-
-http://tds.glos.us/thredds/dodsC/buoy_agg/bgsusd2/bgsusd2.ncml.html 
-
-- Check "time" and "YCHLOR" checkboxes
-- Click on "Get ASCII button" at top
-- New page opens with query URL and query results
+-- Check "time" and "YCHLOR" checkboxes
+-- Click on "Get ASCII button" at top
+-- New page opens with query URL and query results
 
 
 
