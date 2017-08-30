@@ -45,9 +45,9 @@ The URL shown above was created through the following steps:
     - New page opens with query URL and query results
 
 ## Notes
-o The URL produced manually is actually http://tds.glos.us/thredds/dodsC/buoy_agg/bgsusd2/bgsusd2.ncml.ascii?time[0:1:5154],YCHLOR[0:1:5154]. The subscript[0:1:5154] loops the retrieval index from 0 to 5154 with an increment of 1. Removing the subscript retrieves all values.
+- The URL produced manually is actually http://tds.glos.us/thredds/dodsC/buoy_agg/bgsusd2/bgsusd2.ncml.ascii?time[0:1:5154],YCHLOR[0:1:5154]. The subscript[0:1:5154] loops the retrieval index from 0 to 5154 with an increment of 1. Removing the subscript retrieves all values.
 
-o Retrieving the most recent time and observation may require two steps (manual or programmatic):
+- Retrieving the most recent time and observation may require two steps (manual or programmatic):
 
   - Inspection of the data description section (DDS) section at the bottom of the OPENDAP Data Access Form to determine the number of times and observations:
 
@@ -75,7 +75,7 @@ o Retrieving the most recent time and observation may require two steps (manual 
 
   - Updating/adding the subscript [5154:1:5154] to retrieve the last value (5154 = 5155 - 1 because indexing is zero-based) to provide the URL http://tds.glos.us/thredds/dodsC/buoy_agg/bgsusd2/bgsusd2.ncml.ascii?time[5154:1:5154],YCHLOR[5154:1:5154].
 
-o Parameter attributes, including units and standard names, are available on the OPENDAP Data Access Form:
+- Parameter attributes, including units and standard names, are available on the OPENDAP Data Access Form:
 
 ---
 
