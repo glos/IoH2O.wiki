@@ -1,4 +1,4 @@
-This is an example query to retrieve all dissolved oxygen and chlorophyll results for buoy BGSUSD2:
+This is an example query to retrieve all chlorophyll results for buoy BGSUSD2:
 
 http://tds.glos.us/thredds/dodsC/buoy_agg/bgsusd2/bgsusd2.ncml.ascii?time,YCHLOR
 
