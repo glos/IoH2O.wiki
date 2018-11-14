@@ -35,8 +35,7 @@ The URL shown above was created through the following steps:
 
 4. At http://tds.glos.us/thredds/catalog/buoy_agg_standard/bgsusd2/catalog.html, click on `bgsusd2.ncml`.
 
-5. At http://tds.glos.us/thredds/catalog/buoy_agg_standard/bgsusd2/catalog.html?dataset=buoy_agg/bgsusd2/bgsusd
-2.ncml, click on the OPENDAP link.
+5. At http://tds.glos.us/thredds/catalog/buoy_agg_standard/bgsusd2/catalog.html?dataset=buoy_agg/bgsusd2/bgsusd2.ncml, click on the OPENDAP link.
 
 6. At http://tds.glos.us/thredds/dodsC/buoy_agg_standard/bgsusd2/bgsusd2.ncml.html (the OPENDAP Data Access Form), 
 
