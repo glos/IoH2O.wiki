@@ -50,26 +50,26 @@ The URL shown above was created through the following steps:
 
   - Inspection of the data description section (DDS) section at the bottom of the OPENDAP Data Access Form to determine the number of times and observations:
 
-  Dataset {
+>   Dataset {
 
-    String station_name;
-    Float64 lat;
-    Float64 lon;
-    Float64 depth;
-    Float64 time[time = 22468];
-    Float64 Wind_Speed[time = 22468];
-    Float64 water_conductivity[time = 22468];
-    Float64 Water_Temperature_at_Surface[time = 22468];
-    Float64 dissolved_oxygen_saturation[time = 22468];
-    Float64 dissolved_oxygen[time = 22468];
-    Float64 ysi_turbidity[time = 22468];
-    Float64 Air_Pressure[time = 22468];
-    Float64 ysi_blue_green_algae[time = 22468];
-    Float64 Air_Temperature[time = 22468];
-    Float64 Wind_from_Direction[time = 22468];
-    Float64 ph[time = 22468];
-    Float64 ysi_chlorophyll[time = 22468];
-} buoy_agg_standard/bgsusd2/bgsusd2.ncml;
+>     String station_name;
+>     Float64 lat;
+>     Float64 lon;
+>     Float64 depth;
+>     Float64 time[time = 22468];
+>     Float64 Wind_Speed[time = 22468];
+>     Float64 water_conductivity[time = 22468];
+>     Float64 Water_Temperature_at_Surface[time = 22468];
+>     Float64 dissolved_oxygen_saturation[time = 22468];
+>     Float64 dissolved_oxygen[time = 22468];
+>     Float64 ysi_turbidity[time = 22468];
+>     Float64 Air_Pressure[time = 22468];
+>     Float64 ysi_blue_green_algae[time = 22468];
+>     Float64 Air_Temperature[time = 22468];
+>     Float64 Wind_from_Direction[time = 22468];
+>     Float64 ph[time = 22468];
+>     Float64 ysi_chlorophyll[time = 22468];
+> } buoy_agg_standard/bgsusd2/bgsusd2.ncml;
 
   - Updating/adding the subscript [22467:1:22467] to retrieve the last value (22467 = 22468 - 1 because indexing is zero-based) to provide the URL http://tds.glos.us/thredds/dodsC/buoy_agg_standard/bgsusd2/bgsusd2.ncml.ascii?time[22467:1:22467],ysi_chlorophyll[22467:1:22467].
 
