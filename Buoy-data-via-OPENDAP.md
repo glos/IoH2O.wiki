@@ -1,13 +1,13 @@
 This is an example query to retrieve all chlorophyll results for buoy BGSUSD2:
 
-http://tds.glos.us/thredds/dodsC/buoy_agg/bgsusd2/bgsusd2.ncml.ascii?time,YCHLOR
+http://tds.glos.us/thredds/dodsC/buoy_agg_standard/bgsusd2/bgsusd2.ncml.ascii?time,YCHLOR
 
 The URL is an [OPENDAP](https://www.opendap.org/) request that returns an ASCII result along the lines of 
 
     Dataset {
         Float64 time[time = 5155];
         Float64 YCHLOR[time = 5155];
-    } buoy_agg/bgsusd2/bgsusd2.ncml;
+    } buoy_agg_standard/bgsusd2/bgsusd2.ncml;
     ---------------------------------------------
     time[5155]
     5.196096E8, 5.196105E8, 5.196114E8, 
@@ -31,21 +31,21 @@ The URL shown above was created through the following steps:
 
 2. At http://tds.glos.us/thredds/buoys/glos_buoys.html, click on `Buoy_Aggregations`. The underlying data are stored in daily chunks which are aggregated into complete periods of record.
 
-3. At http://tds.glos.us/thredds/catalog/buoy_agg/catalog.html, find and click on `bgsusd2`.
+3. At http://tds.glos.us/thredds/catalog/buoy_agg_standard/catalog.html, find and click on `bgsusd2`.
 
-4. At http://tds.glos.us/thredds/catalog/buoy_agg/bgsusd2/catalog.html, click on `bgsusd2.ncml`.
+4. At http://tds.glos.us/thredds/catalog/buoy_agg_standard/bgsusd2/catalog.html, click on `bgsusd2.ncml`.
 
-5. At http://tds.glos.us/thredds/catalog/buoy_agg/bgsusd2/catalog.html?dataset=buoy_agg/bgsusd2/bgsusd
+5. At http://tds.glos.us/thredds/catalog/buoy_agg_standard/bgsusd2/catalog.html?dataset=buoy_agg/bgsusd2/bgsusd
 2.ncml, click on the OPENDAP link.
 
-6. At http://tds.glos.us/thredds/dodsC/buoy_agg/bgsusd2/bgsusd2.ncml.html (the OPENDAP Data Access Form), 
+6. At http://tds.glos.us/thredds/dodsC/buoy_agg_standard/bgsusd2/bgsusd2.ncml.html (the OPENDAP Data Access Form), 
 
     - Check "time" and "YCHLOR" checkboxes
     - Click on "Get ASCII button" at top
     - New page opens with query URL and query results
 
 ## Notes
-- The URL produced manually is actually http://tds.glos.us/thredds/dodsC/buoy_agg/bgsusd2/bgsusd2.ncml.ascii?time[0:1:5154],YCHLOR[0:1:5154]. The subscript[0:1:5154] loops the retrieval index from 0 to 5154 with an increment of 1. Removing the subscript retrieves all values.
+- The URL produced manually is actually http://tds.glos.us/thredds/dodsC/buoy_agg_standard/bgsusd2/bgsusd2.ncml.ascii?time[0:1:5154],YCHLOR[0:1:5154]. The subscript[0:1:5154] loops the retrieval index from 0 to 5154 with an increment of 1. Removing the subscript retrieves all values.
 
 - Retrieving the most recent time and observation may require two steps (manual or programmatic):
 
@@ -73,7 +73,7 @@ The URL shown above was created through the following steps:
             Float64 PRES[time = 5155];
           } buoy_agg/bgsusd2/bgsusd2.ncml;
 
-  - Updating/adding the subscript [5154:1:5154] to retrieve the last value (5154 = 5155 - 1 because indexing is zero-based) to provide the URL http://tds.glos.us/thredds/dodsC/buoy_agg/bgsusd2/bgsusd2.ncml.ascii?time[5154:1:5154],YCHLOR[5154:1:5154].
+  - Updating/adding the subscript [5154:1:5154] to retrieve the last value (5154 = 5155 - 1 because indexing is zero-based) to provide the URL http://tds.glos.us/thredds/dodsC/buoy_agg_standard/bgsusd2/bgsusd2.ncml.ascii?time[5154:1:5154],YCHLOR[5154:1:5154].
 
 - Parameter attributes, including units and standard names, are available on the OPENDAP Data Access Form:
 
