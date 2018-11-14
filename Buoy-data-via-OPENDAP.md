@@ -1,12 +1,12 @@
 This is an example query to retrieve all chlorophyll results for buoy BGSUSD2:
 
-http://tds.glos.us/thredds/dodsC/buoy_agg_standard/bgsusd2/bgsusd2.ncml.ascii?time,YCHLOR
+http://tds.glos.us/thredds/dodsC/buoy_agg_standard/bgsusd2/bgsusd2.ncml.ascii?time,ysi_chlorophyll
 
 The URL is an [OPENDAP](https://www.opendap.org/) request that returns an ASCII result along the lines of 
 
     Dataset {
         Float64 time[time = 5155];
-        Float64 YCHLOR[time = 5155];
+        Float64 ysi_chlorophyll[time = 5155];
     } buoy_agg_standard/bgsusd2/bgsusd2.ncml;
     ---------------------------------------------
     time[5155]
@@ -16,7 +16,7 @@ The URL is an [OPENDAP](https://www.opendap.org/) request that returns an ASCII 
       .
     5.258079E8, 5.258088E8, 5.258097E8   
     
-    YCHLOR[5155]
+    ysi_chlorophyll[5155]
     1.2, 1.3, 1.2, 
       .
       .
@@ -39,7 +39,7 @@ The URL shown above was created through the following steps:
 
 6. At http://tds.glos.us/thredds/dodsC/buoy_agg_standard/bgsusd2/bgsusd2.ncml.html (the OPENDAP Data Access Form), 
 
-    - Check "time" and "YCHLOR" checkboxes
+    - Check "time" and "ysi_chlorophyll" checkboxes
     - Click on "Get ASCII button" at top
     - New page opens with query URL and query results
 
@@ -50,29 +50,27 @@ The URL shown above was created through the following steps:
 
   - Inspection of the data description section (DDS) section at the bottom of the OPENDAP Data Access Form to determine the number of times and observations:
 
-        DDS: 
-        
-        Dataset {
-            String station_name;
-            Float64 lat;
-            Float64 lon;
-            Float64 depth;
-            Float64 time[time = 5155];
-            Float64 DISOXY[time = 5155];
-            Float64 YCHLOR[time = 5155];
-            Float64 WDIR[time = 5155];
-            Float64 ATMP[time = 5155];
-            Float64 WTMP[time = 5155];
-            Float64 SPCOND[time = 5155];
-            Float64 WSPD[time = 5155];
-            Float64 YBGALG[time = 5155];
-            Float64 PH[time = 5155];
-            Float64 YTURBI[time = 5155];
-            Float64 DIOSAT[time = 5155];
-            Float64 PRES[time = 5155];
-          } buoy_agg/bgsusd2/bgsusd2.ncml;
+       Dataset {
+    String station_name;
+    Float64 lat;
+    Float64 lon;
+    Float64 depth;
+    Float64 time[time = 22468];
+    Float64 Wind_Speed[time = 22468];
+    Float64 water_conductivity[time = 22468];
+    Float64 Water_Temperature_at_Surface[time = 22468];
+    Float64 dissolved_oxygen_saturation[time = 22468];
+    Float64 dissolved_oxygen[time = 22468];
+    Float64 ysi_turbidity[time = 22468];
+    Float64 Air_Pressure[time = 22468];
+    Float64 ysi_blue_green_algae[time = 22468];
+    Float64 Air_Temperature[time = 22468];
+    Float64 Wind_from_Direction[time = 22468];
+    Float64 ph[time = 22468];
+    Float64 ysi_chlorophyll[time = 22468];
+} buoy_agg_standard/bgsusd2/bgsusd2.ncml;
 
-  - Updating/adding the subscript [5154:1:5154] to retrieve the last value (5154 = 5155 - 1 because indexing is zero-based) to provide the URL http://tds.glos.us/thredds/dodsC/buoy_agg_standard/bgsusd2/bgsusd2.ncml.ascii?time[5154:1:5154],YCHLOR[5154:1:5154].
+  - Updating/adding the subscript [22467:1:22467] to retrieve the last value (22467 = 22468 - 1 because indexing is zero-based) to provide the URL http://tds.glos.us/thredds/dodsC/buoy_agg_standard/bgsusd2/bgsusd2.ncml.ascii?time[22467:1:22467],ysi_chlorophyll[22467:1:22467].
 
 - Parameter attributes, including units and standard names, are available on the OPENDAP Data Access Form:
 
