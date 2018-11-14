@@ -49,7 +49,7 @@ The URL shown above was created through the following steps:
 - Retrieving the most recent time and observation may require two steps (manual or programmatic):
 
   - Inspection of the data description section (DDS) section at the bottom of the OPENDAP Data Access Form to determine the number of times and observations:
-
+>
 >   Dataset {
 >
 >     String station_name;
@@ -70,7 +70,7 @@ The URL shown above was created through the following steps:
 >     Float64 ph[time = 22468];
 >     Float64 ysi_chlorophyll[time = 22468];
 > } buoy_agg_standard/bgsusd2/bgsusd2.ncml;
-
+>
   - Updating/adding the subscript [22467:1:22467] to retrieve the last value (22467 = 22468 - 1 because indexing is zero-based) to provide the URL http://tds.glos.us/thredds/dodsC/buoy_agg_standard/bgsusd2/bgsusd2.ncml.ascii?time[22467:1:22467],ysi_chlorophyll[22467:1:22467].
 
 - Parameter attributes, including units and standard names, are available on the OPENDAP Data Access Form:
