@@ -44,13 +44,14 @@ The URL shown above was created through the following steps:
     - New page opens with query URL and query results
 
 ## Notes
-- The URL produced manually is actually http://tds.glos.us/thredds/dodsC/buoy_agg_standard/bgsusd2/bgsusd2.ncml.ascii?time[0:1:5154],YCHLOR[0:1:5154]. The subscript[0:1:5154] loops the retrieval index from 0 to 5154 with an increment of 1. Removing the subscript retrieves all values.
+- The URL produced manually will actually look like http://tds.glos.us/thredds/dodsC/buoy_agg_standard/bgsusd2/bgsusd2.ncml.ascii?time[0:1:5154],YCHLOR[0:1:5154]. The subscript[0:1:5154] loops the retrieval index from 0 to 5154 with an increment of 1. Removing the subscript retrieves all values.
 
 - Retrieving the most recent time and observation may require two steps (manual or programmatic):
 
   - Inspection of the data description section (DDS) section at the bottom of the OPENDAP Data Access Form to determine the number of times and observations:
 
-       Dataset {
+  Dataset {
+
     String station_name;
     Float64 lat;
     Float64 lon;
